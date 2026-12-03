@@ -1,16 +1,16 @@
 #!name=AdBlock-Lite (Loon)
 #!desc=日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
-#!date=2026/12/01 17:19:51
+#!date=2026/12/03 00:00:13
 # NAME: AdBlock-Lite (Loon)
 # 规则用途: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 # 原作者: QuantumultX-CN
-# 上游更新时间: 2026-12-01 17:19:51 (UTC+8)
+# 上游更新时间: 2026-12-03 00:00:13 (UTC+8)
 # 自动检查间隔: 每 12 小时（GitHub Actions，运行时间可能延迟）
 # 更新时间说明: 来自原 QX 规则的 UPDATED；实际检查时间请查看仓库 Actions。
 # Loon 使用方法: 添加为远程规则，策略选择 REJECT；不是插件，无需 MITM。
 # UPSTREAM: https://raw.githubusercontent.com/hwind2021/QuantumultX-AdBlock-CN/main/quantumultx/filter/AdBlock-Lite.list
 # SOURCE LICENSE: https://github.com/hwind2021/QuantumultX-AdBlock-CN/blob/main/LICENSE
-# Rule count: 22518
+# Rule count: 22505
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,001union.com
@@ -138,7 +138,6 @@ DOMAIN-SUFFIX,1495039.com
 DOMAIN-SUFFIX,152media.com
 DOMAIN-SUFFIX,158aq.com
 DOMAIN-SUFFIX,15gifts.com
-DOMAIN-SUFFIX,15tianqi.com
 DOMAIN-SUFFIX,163ren.com
 DOMAIN-SUFFIX,166br.com
 DOMAIN-SUFFIX,168.it168.com
@@ -2822,7 +2821,6 @@ DOMAIN-SUFFIX,blogtraffic.de
 DOMAIN-SUFFIX,blogtw.net
 DOMAIN-SUFFIX,blood23.cn
 DOMAIN-SUFFIX,blossoms.com
-DOMAIN-SUFFIX,blu5fdclr.com
 DOMAIN-SUFFIX,bluecava.com
 DOMAIN-SUFFIX,blueconic.net
 DOMAIN-SUFFIX,bluecounter.de
@@ -3432,7 +3430,6 @@ DOMAIN-SUFFIX,clickbooth.com
 DOMAIN-SUFFIX,clickboothlnk.com
 DOMAIN-SUFFIX,clickbrainiacs.com
 DOMAIN-SUFFIX,clickcash.com
-DOMAIN-SUFFIX,clickcdn.co
 DOMAIN-SUFFIX,clickcease.com
 DOMAIN-SUFFIX,clickcertain.com
 DOMAIN-SUFFIX,clickclick.net
@@ -4522,6 +4519,7 @@ DOMAIN-SUFFIX,dm1.zjydt.com
 DOMAIN-SUFFIX,dm50.jkyd.net
 DOMAIN-SUFFIX,dm50.yxlady.com
 DOMAIN-SUFFIX,dm7gsepi27zsx.cloudfront.net
+DOMAIN-SUFFIX,dma.15tianqi.com
 DOMAIN-SUFFIX,dmanalytics1.com
 DOMAIN-SUFFIX,dmapp.youku.com
 DOMAIN-SUFFIX,dmclick.cn
@@ -7092,6 +7090,7 @@ DOMAIN-SUFFIX,js2.vgetv1.xyz
 DOMAIN-SUFFIX,js4.eastmoney.com
 DOMAIN-SUFFIX,js50.yxlady.com
 DOMAIN-SUFFIX,js9318.bllzgqbyp.com
+DOMAIN-SUFFIX,jsa.15tianqi.com
 DOMAIN-SUFFIX,jsapi.html5.qq.com
 DOMAIN-SUFFIX,jsb.qianzhan.com
 DOMAIN-SUFFIX,jscdndel.com
@@ -7283,7 +7282,6 @@ DOMAIN-SUFFIX,kuaigao.rrsdl.com
 DOMAIN-SUFFIX,kuaikaiapp.com
 DOMAIN-SUFFIX,kuaikan.netmon.360safe.com
 DOMAIN-SUFFIX,kuaishang.cn
-DOMAIN-SUFFIX,kuaizitech.com
 DOMAIN-SUFFIX,kudifish.com
 DOMAIN-SUFFIX,kugo.cc
 DOMAIN-SUFFIX,kuguopush.com
@@ -9978,7 +9976,6 @@ DOMAIN-SUFFIX,pushmenews.com
 DOMAIN-SUFFIX,pushmobilenews.com
 DOMAIN-SUFFIX,pushnami.com
 DOMAIN-SUFFIX,pushnews.eu
-DOMAIN-SUFFIX,pushnews.org
 DOMAIN-SUFFIX,pushno.com
 DOMAIN-SUFFIX,pushnotifications.click
 DOMAIN-SUFFIX,pushowl.com
@@ -10117,7 +10114,6 @@ DOMAIN-SUFFIX,qtmojo.com
 DOMAIN-SUFFIX,quadran.eu
 DOMAIN-SUFFIX,quanbailing.com
 DOMAIN-SUFFIX,quancee.top
-DOMAIN-SUFFIX,quanta-wave.com
 DOMAIN-SUFFIX,quantumads.com
 DOMAIN-SUFFIX,quantummetric.com
 DOMAIN-SUFFIX,quantumws.net
@@ -10607,6 +10603,7 @@ DOMAIN-SUFFIX,saitef.cn
 DOMAIN-SUFFIX,sakura-traffic.com
 DOMAIN-SUFFIX,salary.xiao84.com
 DOMAIN-SUFFIX,salecycle.com
+DOMAIN-SUFFIX,sales-frontier.com
 DOMAIN-SUFFIX,sales-pop-dot-autoketing-production-sdk.appspot.com
 DOMAIN-SUFFIX,salesviewer.com
 DOMAIN-SUFFIX,salesviewer.org
@@ -10786,7 +10783,6 @@ DOMAIN-SUFFIX,seitentipp.com
 DOMAIN-SUFFIX,seitwert.de
 DOMAIN-SUFFIX,sekindo.com
 DOMAIN-SUFFIX,sekomums.lv
-DOMAIN-SUFFIX,sel-sel-fie.com
 DOMAIN-SUFFIX,selaris.com
 DOMAIN-SUFFIX,selectivesummer.com
 DOMAIN-SUFFIX,selectr.net
@@ -11480,7 +11476,6 @@ DOMAIN-SUFFIX,successfultogether.co.uk
 DOMAIN-SUFFIX,suedai.com
 DOMAIN-SUFFIX,sumo.com
 DOMAIN-SUFFIX,sumome.com
-DOMAIN-SUFFIX,sums.suning.com
 DOMAIN-SUFFIX,sunderport.com.cn
 DOMAIN-SUFFIX,sundxs.com
 DOMAIN-SUFFIX,sunios.de
@@ -11718,7 +11713,6 @@ DOMAIN-SUFFIX,tedioustooth.com
 DOMAIN-SUFFIX,teensexgfs.com
 DOMAIN-SUFFIX,teinfo.wps.cn
 DOMAIN-SUFFIX,tejia.gaibang.fun
-DOMAIN-SUFFIX,tel-tel-fie.com
 DOMAIN-SUFFIX,telecommand.telemetry.microsoft.com.nsatc.net
 DOMAIN-SUFFIX,telemetric.dk
 DOMAIN-SUFFIX,telemetry.appex.bing.net
@@ -11727,7 +11721,6 @@ DOMAIN-SUFFIX,telemetry.urs.microsoft.com
 DOMAIN-SUFFIX,telize.com
 DOMAIN-SUFFIX,teljari.is
 DOMAIN-SUFFIX,tellapart.com
-DOMAIN-SUFFIX,telllwrite.com
 DOMAIN-SUFFIX,temai.snssdk.com
 DOMAIN-SUFFIX,temai.taobao.com
 DOMAIN-SUFFIX,temp.163.com
@@ -13684,7 +13677,6 @@ DOMAIN,13yg.cn
 DOMAIN,152media.com
 DOMAIN,158aq.com
 DOMAIN,15gifts.com
-DOMAIN,15tianqi.com
 DOMAIN,166br.com
 DOMAIN,1717gs.com
 DOMAIN,1797wan.com
@@ -15163,7 +15155,6 @@ DOMAIN,blogtraffic.de
 DOMAIN,blogtw.net
 DOMAIN,blood23.cn
 DOMAIN,blossoms.com
-DOMAIN,blu5fdclr.com
 DOMAIN,bluecava.com
 DOMAIN,blueconic.net
 DOMAIN,bluecounter.de
@@ -16284,6 +16275,7 @@ DOMAIN,dm1.3199.cn
 DOMAIN,dm1.3328.cn
 DOMAIN,dm1.yongkao.com
 DOMAIN,dm7gsepi27zsx.cloudfront.net
+DOMAIN,dma.15tianqi.com
 DOMAIN,dmanalytics1.com
 DOMAIN,dmclick.cn
 DOMAIN,dmdi.pl
@@ -17905,6 +17897,7 @@ DOMAIN,js.static.tebaidu.cn
 DOMAIN,js.yulzm.com
 DOMAIN,js2.vgetv.xyz
 DOMAIN,js2.vgetv1.xyz
+DOMAIN,jsa.15tianqi.com
 DOMAIN,jsapi.html5.qq.com
 DOMAIN,jscdndel.com
 DOMAIN,jscoinminer.com
@@ -18030,7 +18023,6 @@ DOMAIN,ksyrium0014.com
 DOMAIN,kuaica.info
 DOMAIN,kuaidifeng.cn
 DOMAIN,kuaishang.cn
-DOMAIN,kuaizitech.com
 DOMAIN,kugo.cc
 DOMAIN,kuhou.com
 DOMAIN,kuk8.com
@@ -19896,7 +19888,6 @@ DOMAIN,pushmenews.com
 DOMAIN,pushmobilenews.com
 DOMAIN,pushnami.com
 DOMAIN,pushnews.eu
-DOMAIN,pushnews.org
 DOMAIN,pushno.com
 DOMAIN,pushnotifications.click
 DOMAIN,pushowl.com
@@ -19979,7 +19970,6 @@ DOMAIN,qstore.inner.api.sj.360.cn
 DOMAIN,quadran.eu
 DOMAIN,quanbailing.com
 DOMAIN,quancee.top
-DOMAIN,quanta-wave.com
 DOMAIN,quantumads.com
 DOMAIN,quantummetric.com
 DOMAIN,quantumws.net
@@ -20306,6 +20296,7 @@ DOMAIN,sail-personalize.com
 DOMAIN,sailif.com
 DOMAIN,sakura-traffic.com
 DOMAIN,salecycle.com
+DOMAIN,sales-frontier.com
 DOMAIN,sales-pop-dot-autoketing-production-sdk.appspot.com
 DOMAIN,salesviewer.com
 DOMAIN,salesviewer.org
@@ -20413,7 +20404,6 @@ DOMAIN,seitentipp.com
 DOMAIN,seitwert.de
 DOMAIN,sekindo.com
 DOMAIN,sekomums.lv
-DOMAIN,sel-sel-fie.com
 DOMAIN,selaris.com
 DOMAIN,selectivesummer.com
 DOMAIN,selectr.net
@@ -20906,7 +20896,6 @@ DOMAIN,successfultogether.co.uk
 DOMAIN,suedai.com
 DOMAIN,sumo.com
 DOMAIN,sumome.com
-DOMAIN,sums.suning.com
 DOMAIN,sunderport.com.cn
 DOMAIN,sundxs.com
 DOMAIN,sunios.de
@@ -21066,11 +21055,9 @@ DOMAIN,tedioustooth.com
 DOMAIN,teensexgfs.com
 DOMAIN,teinfo.wps.cn
 DOMAIN,tejia.gaibang.fun
-DOMAIN,tel-tel-fie.com
 DOMAIN,telemetric.dk
 DOMAIN,telize.com
 DOMAIN,teljari.is
-DOMAIN,telllwrite.com
 DOMAIN,template.liusha.info
 DOMAIN,tendertest.com
 DOMAIN,tenmax.io

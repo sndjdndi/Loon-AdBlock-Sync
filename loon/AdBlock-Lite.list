@@ -1,16 +1,16 @@
 #!name=AdBlock-Lite (Loon)
 #!desc=日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
-#!date=2026/12/07 09:48:16
+#!date=2026/12/08 14:42:16
 # NAME: AdBlock-Lite (Loon)
 # 规则用途: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 # 原作者: QuantumultX-CN
-# 上游更新时间: 2026-12-07 09:48:16 (UTC+8)
+# 上游更新时间: 2026-12-08 14:42:16 (UTC+8)
 # 自动检查间隔: 每 12 小时（GitHub Actions，运行时间可能延迟）
 # 更新时间说明: 来自原 QX 规则的 UPDATED；实际检查时间请查看仓库 Actions。
 # Loon 使用方法: 添加为远程规则，策略选择 REJECT；不是插件，无需 MITM。
 # UPSTREAM: https://raw.githubusercontent.com/hwind2021/QuantumultX-AdBlock-CN/main/quantumultx/filter/AdBlock-Lite.list
 # SOURCE LICENSE: https://github.com/hwind2021/QuantumultX-AdBlock-CN/blob/main/LICENSE
-# Rule count: 22505
+# Rule count: 22500
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,001union.com
@@ -56,6 +56,7 @@ DOMAIN-SUFFIX,1.11467.com
 DOMAIN-SUFFIX,1.51sxue.cn
 DOMAIN-SUFFIX,1.5646.cn
 DOMAIN-SUFFIX,1.66law.cn
+DOMAIN-SUFFIX,1.aili.com
 DOMAIN-SUFFIX,1.arpun.com
 DOMAIN-SUFFIX,1.bh5.com.cn
 DOMAIN-SUFFIX,1.chcx.cn
@@ -180,6 +181,7 @@ DOMAIN-SUFFIX,1web.me
 DOMAIN-SUFFIX,1worldonline.com
 DOMAIN-SUFFIX,1x3x.com
 DOMAIN-SUFFIX,2.1010pic.com
+DOMAIN-SUFFIX,2.aili.com
 DOMAIN-SUFFIX,2.arpun.com
 DOMAIN-SUFFIX,2.haoxue360.com
 DOMAIN-SUFFIX,2.letvlive.com
@@ -548,6 +550,7 @@ DOMAIN-SUFFIX,92x.tumblr.com
 DOMAIN-SUFFIX,930.dragonparking.com
 DOMAIN-SUFFIX,93ta.cn
 DOMAIN-SUFFIX,93vitui.com
+DOMAIN-SUFFIX,94ab.com
 DOMAIN-SUFFIX,94lm.com
 DOMAIN-SUFFIX,9519.net
 DOMAIN-SUFFIX,95558000.com
@@ -1859,7 +1862,6 @@ DOMAIN-SUFFIX,aider-res.meizu.com
 DOMAIN-SUFFIX,aihaoduo.cn
 DOMAIN-SUFFIX,aiia.xin
 DOMAIN-SUFFIX,aiks.wang
-DOMAIN-SUFFIX,aili.com
 DOMAIN-SUFFIX,aim4media.com
 DOMAIN-SUFFIX,aima.shouhome.com
 DOMAIN-SUFFIX,aima.weathercn.com
@@ -2983,7 +2985,6 @@ DOMAIN-SUFFIX,burnbubble.com
 DOMAIN-SUFFIX,burstbeacon.com
 DOMAIN-SUFFIX,burstnet.com
 DOMAIN-SUFFIX,burt.io
-DOMAIN-SUFFIX,business.92wy.com
 DOMAIN-SUFFIX,businesscare.com
 DOMAIN-SUFFIX,businessclick.ch
 DOMAIN-SUFFIX,businessclick.com
@@ -5323,7 +5324,6 @@ DOMAIN-SUFFIX,fcm.baidu.com
 DOMAIN-SUFFIX,fcs.ovh
 DOMAIN-SUFFIX,fd.anzhi.com
 DOMAIN-SUFFIX,fd2.m.630book.la
-DOMAIN-SUFFIX,fdc.my0511.com
 DOMAIN-SUFFIX,fdkjt.cn
 DOMAIN-SUFFIX,fds.api.moji.com
 DOMAIN-SUFFIX,fe.lea.lycos.co.uk
@@ -11115,7 +11115,6 @@ DOMAIN-SUFFIX,softonic-analytics.net
 DOMAIN-SUFFIX,softonicads.com
 DOMAIN-SUFFIX,softpopads.com
 DOMAIN-SUFFIX,sohu.husenfood.com
-DOMAIN-SUFFIX,sojern.com
 DOMAIN-SUFFIX,soko.ai
 DOMAIN-SUFFIX,sokrati.com
 DOMAIN-SUFFIX,solocpm.com
@@ -13426,7 +13425,6 @@ DOMAIN-SUFFIX,yqjxzw.com
 DOMAIN-SUFFIX,yrxmr.com
 DOMAIN-SUFFIX,ys6ot.cn
 DOMAIN-SUFFIX,ysjwj.com
-DOMAIN-SUFFIX,ysm.ezprice.net
 DOMAIN-SUFFIX,ysont.cn
 DOMAIN-SUFFIX,yt-adp.nosdn.127.net
 DOMAIN-SUFFIX,yt-adp.ws.126.net
@@ -13852,6 +13850,7 @@ DOMAIN,9188car.com
 DOMAIN,91p20.space
 DOMAIN,92caijing.com
 DOMAIN,93ta.cn
+DOMAIN,94ab.com
 DOMAIN,964ka.cn
 DOMAIN,98hx.cn
 DOMAIN,999d.com
@@ -14559,7 +14558,6 @@ DOMAIN,aidaicn.com
 DOMAIN,aidata.io
 DOMAIN,aiia.xin
 DOMAIN,aiks.wang
-DOMAIN,aili.com
 DOMAIN,aim4media.com
 DOMAIN,aima.shouhome.com
 DOMAIN,aima.weathercn.com
@@ -16822,7 +16820,6 @@ DOMAIN,fc.webmasterpro.de
 DOMAIN,fcm.baidu.com
 DOMAIN,fcs.ovh
 DOMAIN,fd2.m.630book.la
-DOMAIN,fdc.my0511.com
 DOMAIN,fdkjt.cn
 DOMAIN,feathr.co
 DOMAIN,feature.fm
@@ -20651,7 +20648,6 @@ DOMAIN,softonic-analytics.net
 DOMAIN,softonicads.com
 DOMAIN,softpopads.com
 DOMAIN,sohu.husenfood.com
-DOMAIN,sojern.com
 DOMAIN,soko.ai
 DOMAIN,sokrati.com
 DOMAIN,solocpm.com
@@ -22120,7 +22116,6 @@ DOMAIN,yousuode.cn
 DOMAIN,youyijia021.com
 DOMAIN,yp.shuhuangge.org
 DOMAIN,yppw666.cn
-DOMAIN,ysm.ezprice.net
 DOMAIN,ysont.cn
 DOMAIN,yt-adv.bn.netease.com
 DOMAIN,ytelc.com

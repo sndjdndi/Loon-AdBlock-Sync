@@ -1,16 +1,16 @@
 #!name=AdBlock-Lite (Loon)
 #!desc=日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
-#!date=2026/12/10 16:46:29
+#!date=2026/12/11 18:04:07
 # NAME: AdBlock-Lite (Loon)
 # 规则用途: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 # 原作者: QuantumultX-CN
-# 上游更新时间: 2026-12-10 16:46:29 (UTC+8)
+# 上游更新时间: 2026-12-11 18:04:07 (UTC+8)
 # 自动检查间隔: 每 12 小时（GitHub Actions，运行时间可能延迟）
 # 更新时间说明: 来自原 QX 规则的 UPDATED；实际检查时间请查看仓库 Actions。
 # Loon 使用方法: 添加为远程规则，策略选择 REJECT；不是插件，无需 MITM。
 # UPSTREAM: https://raw.githubusercontent.com/hwind2021/QuantumultX-AdBlock-CN/main/quantumultx/filter/AdBlock-Lite.list
 # SOURCE LICENSE: https://github.com/hwind2021/QuantumultX-AdBlock-CN/blob/main/LICENSE
-# Rule count: 22500
+# Rule count: 22496
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,001union.com
@@ -98,7 +98,6 @@ DOMAIN-SUFFIX,100fenlm.com
 DOMAIN-SUFFIX,100widgets.com
 DOMAIN-SUFFIX,1017.cn
 DOMAIN-SUFFIX,101m3.com
-DOMAIN-SUFFIX,1024mzs.pw
 DOMAIN-SUFFIX,103092804.com
 DOMAIN-SUFFIX,103bees.com
 DOMAIN-SUFFIX,105app.com
@@ -2419,7 +2418,6 @@ DOMAIN-SUFFIX,b7sw62.pingshu8.xyz
 DOMAIN-SUFFIX,babator.com
 DOMAIN-SUFFIX,bablace.com
 DOMAIN-SUFFIX,babyboomboomads.com
-DOMAIN-SUFFIX,backbeatmedia.com
 DOMAIN-SUFFIX,backlink-test.de
 DOMAIN-SUFFIX,backlinkdino.de
 DOMAIN-SUFFIX,backlinks.com
@@ -13653,7 +13651,6 @@ DOMAIN,1.tongquee.com
 DOMAIN,100cpc.com
 DOMAIN,100widgets.com
 DOMAIN,101m3.com
-DOMAIN,1024mzs.pw
 DOMAIN,103092804.com
 DOMAIN,103bees.com
 DOMAIN,105app.com
@@ -14906,7 +14903,6 @@ DOMAIN,b5h7.com
 DOMAIN,babator.com
 DOMAIN,bablace.com
 DOMAIN,babyboomboomads.com
-DOMAIN,backbeatmedia.com
 DOMAIN,backlink-test.de
 DOMAIN,backlinkdino.de
 DOMAIN,backlinks.com

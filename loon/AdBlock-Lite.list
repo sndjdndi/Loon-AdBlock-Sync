@@ -1,16 +1,16 @@
 #!name=AdBlock-Lite (Loon)
 #!desc=日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
-#!date=2026/12/13 16:26:29
+#!date=2026/12/14 16:57:03
 # NAME: AdBlock-Lite (Loon)
 # 规则用途: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 # 原作者: QuantumultX-CN
-# 上游更新时间: 2026-12-13 16:26:29 (UTC+8)
+# 上游更新时间: 2026-12-14 16:57:03 (UTC+8)
 # 自动检查间隔: 每 12 小时（GitHub Actions，运行时间可能延迟）
 # 更新时间说明: 来自原 QX 规则的 UPDATED；实际检查时间请查看仓库 Actions。
 # Loon 使用方法: 添加为远程规则，策略选择 REJECT；不是插件，无需 MITM。
 # UPSTREAM: https://raw.githubusercontent.com/hwind2021/QuantumultX-AdBlock-CN/main/quantumultx/filter/AdBlock-Lite.list
 # SOURCE LICENSE: https://github.com/hwind2021/QuantumultX-AdBlock-CN/blob/main/LICENSE
-# Rule count: 22496
+# Rule count: 22461
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,001union.com
@@ -1605,7 +1605,6 @@ DOMAIN-SUFFIX,adtrix.com
 DOMAIN-SUFFIX,adtrk.me
 DOMAIN-SUFFIX,adtrue.com
 DOMAIN-SUFFIX,adui.tg.meitu.com
-DOMAIN-SUFFIX,adult.xyz
 DOMAIN-SUFFIX,adult3dcomics.com
 DOMAIN-SUFFIX,adultadvertising.net
 DOMAIN-SUFFIX,adultadworld.com
@@ -2380,7 +2379,6 @@ DOMAIN-SUFFIX,azjmp.com
 DOMAIN-SUFFIX,aznapoz.info
 DOMAIN-SUFFIX,azointel.com
 DOMAIN-SUFFIX,azoogleads.com
-DOMAIN-SUFFIX,b-m.xyz
 DOMAIN-SUFFIX,b.16vcd.com
 DOMAIN-SUFFIX,b.53yao.com
 DOMAIN-SUFFIX,b.77shw.com
@@ -5350,7 +5348,6 @@ DOMAIN-SUFFIX,ferank.fr
 DOMAIN-SUFFIX,fermolo.info
 DOMAIN-SUFFIX,fernomius.com
 DOMAIN-SUFFIX,fessoovy.com
-DOMAIN-SUFFIX,festaporno.com
 DOMAIN-SUFFIX,ff.meikanguo.com
 DOMAIN-SUFFIX,ff.xue63.com
 DOMAIN-SUFFIX,ff123.hao0202.com
@@ -5515,7 +5512,6 @@ DOMAIN-SUFFIX,fresh8.co
 DOMAIN-SUFFIX,freshcounter.com
 DOMAIN-SUFFIX,freshmarketer.com
 DOMAIN-SUFFIX,freshplum.com
-DOMAIN-SUFFIX,frestacero.com
 DOMAIN-SUFFIX,friendbuy.com
 DOMAIN-SUFFIX,friendlyduck.com
 DOMAIN-SUFFIX,frivol-ads.com
@@ -5779,7 +5775,6 @@ DOMAIN-SUFFIX,ggmm777.com
 DOMAIN-SUFFIX,ggr.yxdown.com
 DOMAIN-SUFFIX,ggs.myzaker.com
 DOMAIN-SUFFIX,ggsafe.com
-DOMAIN-SUFFIX,ggsfq.com
 DOMAIN-SUFFIX,ggtp-1255424916.cos.ap-chengdu.myqcloud.com
 DOMAIN-SUFFIX,ggv.cmvideo.cn
 DOMAIN-SUFFIX,ggw.gusuwang.com
@@ -6144,7 +6139,6 @@ DOMAIN-SUFFIX,highmetrics.com
 DOMAIN-SUFFIX,hihufu.cn
 DOMAIN-SUFFIX,hiido.com
 DOMAIN-SUFFIX,hijack.baidu.com
-DOMAIN-SUFFIX,hikvar.ru
 DOMAIN-SUFFIX,hilariouszinc.com
 DOMAIN-SUFFIX,hilltopads.net
 DOMAIN-SUFFIX,himandy.com
@@ -8381,7 +8375,6 @@ DOMAIN-SUFFIX,mifun.mobi
 DOMAIN-SUFFIX,migcreport.g.mi.com
 DOMAIN-SUFFIX,miidi.net
 DOMAIN-SUFFIX,mijifen.com
-DOMAIN-SUFFIX,mileporn.com
 DOMAIN-SUFFIX,milk.yesky.com.cn
 DOMAIN-SUFFIX,millennialmedia.com
 DOMAIN-SUFFIX,millwardbrownacsr.com
@@ -8875,7 +8868,6 @@ DOMAIN-SUFFIX,neudesicmediagroup.com
 DOMAIN-SUFFIX,new.taobc.com
 DOMAIN-SUFFIX,new.yokaunion.com
 DOMAIN-SUFFIX,newads.bangbros.com
-DOMAIN-SUFFIX,newagerevenue.com
 DOMAIN-SUFFIX,newdosug.eu
 DOMAIN-SUFFIX,newjulads.com
 DOMAIN-SUFFIX,newmayads.com
@@ -9680,7 +9672,6 @@ DOMAIN-SUFFIX,policy.jd.com
 DOMAIN-SUFFIX,policy.video.iqiyi.com
 DOMAIN-SUFFIX,polluxnetwork.com
 DOMAIN-SUFFIX,polyad.net
-DOMAIN-SUFFIX,polydarth.com
 DOMAIN-SUFFIX,polymorphicads.jp
 DOMAIN-SUFFIX,pop.code.poyang.cn
 DOMAIN-SUFFIX,pop.sjk.ijinshan.com
@@ -9713,11 +9704,9 @@ DOMAIN-SUFFIX,pornattitude.com
 DOMAIN-SUFFIX,pornconversions.com
 DOMAIN-SUFFIX,porndroids.com
 DOMAIN-SUFFIX,pornearn.com
-DOMAIN-SUFFIX,pornglee.com
 DOMAIN-SUFFIX,porngraph.com
 DOMAIN-SUFFIX,porngray.com
 DOMAIN-SUFFIX,pornkings.com
-DOMAIN-SUFFIX,pornleep.com
 DOMAIN-SUFFIX,porntrack.com
 DOMAIN-SUFFIX,porojo.net
 DOMAIN-SUFFIX,portfold.com
@@ -9987,7 +9976,6 @@ DOMAIN-SUFFIX,pushvip.ru
 DOMAIN-SUFFIX,pushwhy.com
 DOMAIN-SUFFIX,pushwoosh.com
 DOMAIN-SUFFIX,pussl3.com
-DOMAIN-SUFFIX,pussl48.com
 DOMAIN-SUFFIX,pussy-pics.net
 DOMAIN-SUFFIX,pussyeatingclub.com
 DOMAIN-SUFFIX,putrr16.com
@@ -11172,7 +11160,6 @@ DOMAIN-SUFFIX,splyt.com
 DOMAIN-SUFFIX,spn-twr-14.com
 DOMAIN-SUFFIX,spongecell.com
 DOMAIN-SUFFIX,sponsorcounter.de
-DOMAIN-SUFFIX,sponsored.com
 DOMAIN-SUFFIX,sponsorpay.com
 DOMAIN-SUFFIX,sportradarserving.com
 DOMAIN-SUFFIX,spotscenered.info
@@ -11740,7 +11727,6 @@ DOMAIN-SUFFIX,terratraf.com
 DOMAIN-SUFFIX,terren.cntv.cn
 DOMAIN-SUFFIX,test.ott.youku.com
 DOMAIN-SUFFIX,test.surepush.cn
-DOMAIN-SUFFIX,test1productions.com
 DOMAIN-SUFFIX,testfilter.com
 DOMAIN-SUFFIX,testin.cn
 DOMAIN-SUFFIX,testnet.nl
@@ -11871,7 +11857,6 @@ DOMAIN-SUFFIX,tns-sifo.se
 DOMAIN-SUFFIX,toblog.snssdk.com
 DOMAIN-SUFFIX,toboads.com
 DOMAIN-SUFFIX,toc.io
-DOMAIN-SUFFIX,todayapp.tv
 DOMAIN-SUFFIX,todayjiaxiang.cn
 DOMAIN-SUFFIX,tokenads.com
 DOMAIN-SUFFIX,tollfreeforwarding.com
@@ -12866,13 +12851,11 @@ DOMAIN-SUFFIX,weixin.renrenying.com
 DOMAIN-SUFFIX,weixingshexiangji.net
 DOMAIN-SUFFIX,weizjzg.com
 DOMAIN-SUFFIX,wejibk.com.cn
-DOMAIN-SUFFIX,wel-wel-fie.com
 DOMAIN-SUFFIX,weld.iefsf.com
 DOMAIN-SUFFIX,weld.uunice.com
 DOMAIN-SUFFIX,weld830.uunice.com
 DOMAIN-SUFFIX,weldc1.021ye.com
 DOMAIN-SUFFIX,wellhello.com
-DOMAIN-SUFFIX,welllwrite.com
 DOMAIN-SUFFIX,welt-der-links.de
 DOMAIN-SUFFIX,weownthetraffic.com
 DOMAIN-SUFFIX,wep016.top
@@ -13090,7 +13073,6 @@ DOMAIN-SUFFIX,x8ad.com
 DOMAIN-SUFFIX,xad.com
 DOMAIN-SUFFIX,xadcentral.com
 DOMAIN-SUFFIX,xavingtsun.com
-DOMAIN-SUFFIX,xaxoro.com
 DOMAIN-SUFFIX,xbtw.com
 DOMAIN-SUFFIX,xbzzzx.com
 DOMAIN-SUFFIX,xc.08an.com
@@ -14378,7 +14360,6 @@ DOMAIN,adtriba.com
 DOMAIN,adtrieval.com
 DOMAIN,adtrix.com
 DOMAIN,adtrue.com
-DOMAIN,adult.xyz
 DOMAIN,adult3dcomics.com
 DOMAIN,adultadworld.com
 DOMAIN,adultblogtoplist.com
@@ -14883,7 +14864,6 @@ DOMAIN,azjmp.com
 DOMAIN,aznapoz.info
 DOMAIN,azointel.com
 DOMAIN,azoogleads.com
-DOMAIN,b-m.xyz
 DOMAIN,b.16vcd.com
 DOMAIN,b.77shw.com
 DOMAIN,b.a0trade.top
@@ -16833,7 +16813,6 @@ DOMAIN,ferank.fr
 DOMAIN,fermolo.info
 DOMAIN,fernomius.com
 DOMAIN,fessoovy.com
-DOMAIN,festaporno.com
 DOMAIN,ff.xue63.com
 DOMAIN,ff123.hao0202.com
 DOMAIN,fgp.i8l7tg.cn
@@ -16966,7 +16945,6 @@ DOMAIN,fresh8.co
 DOMAIN,freshcounter.com
 DOMAIN,freshmarketer.com
 DOMAIN,freshplum.com
-DOMAIN,frestacero.com
 DOMAIN,friendbuy.com
 DOMAIN,friendlyduck.com
 DOMAIN,frivol-ads.com
@@ -17334,7 +17312,6 @@ DOMAIN,higherengine.com
 DOMAIN,highmetrics.com
 DOMAIN,hiido.com
 DOMAIN,hijack.baidu.com
-DOMAIN,hikvar.ru
 DOMAIN,hilariouszinc.com
 DOMAIN,himediads.com
 DOMAIN,hioqbb99.biqugeso.com
@@ -18788,7 +18765,6 @@ DOMAIN,midas-i.com
 DOMAIN,midas-network.com
 DOMAIN,mieru-ca.com
 DOMAIN,mifun.mobi
-DOMAIN,mileporn.com
 DOMAIN,milotree.com
 DOMAIN,mindlytix.com
 DOMAIN,mindtake.com
@@ -19129,7 +19105,6 @@ DOMAIN,netzaehler.de
 DOMAIN,netzstat.ch
 DOMAIN,neudesicmediagroup.com
 DOMAIN,newads.bangbros.com
-DOMAIN,newagerevenue.com
 DOMAIN,newdosug.eu
 DOMAIN,newmayads.com
 DOMAIN,newnudecash.com
@@ -19655,7 +19630,6 @@ DOMAIN,polarmobile.com
 DOMAIN,pole.6rooms.com
 DOMAIN,polluxnetwork.com
 DOMAIN,polyad.net
-DOMAIN,polydarth.com
 DOMAIN,polymorphicads.jp
 DOMAIN,pop3.fuxids.com
 DOMAIN,pop800.com
@@ -19680,11 +19654,9 @@ DOMAIN,pornattitude.com
 DOMAIN,pornconversions.com
 DOMAIN,porndroids.com
 DOMAIN,pornearn.com
-DOMAIN,pornglee.com
 DOMAIN,porngraph.com
 DOMAIN,porngray.com
 DOMAIN,pornkings.com
-DOMAIN,pornleep.com
 DOMAIN,porntrack.com
 DOMAIN,porojo.net
 DOMAIN,portfold.com
@@ -19894,7 +19866,6 @@ DOMAIN,pushvip.ru
 DOMAIN,pushwhy.com
 DOMAIN,pushwoosh.com
 DOMAIN,pussl3.com
-DOMAIN,pussl48.com
 DOMAIN,pussy-pics.net
 DOMAIN,pussyeatingclub.com
 DOMAIN,putrr16.com
@@ -20691,7 +20662,6 @@ DOMAIN,splyt.com
 DOMAIN,spn-twr-14.com
 DOMAIN,spongecell.com
 DOMAIN,sponsorcounter.de
-DOMAIN,sponsored.com
 DOMAIN,sportradarserving.com
 DOMAIN,spotscenered.info
 DOMAIN,spottednoise.com
@@ -21064,7 +21034,6 @@ DOMAIN,terorie.com
 DOMAIN,terraclicks.com
 DOMAIN,terrapush.com
 DOMAIN,terratraf.com
-DOMAIN,test1productions.com
 DOMAIN,testfilter.com
 DOMAIN,testnet.nl
 DOMAIN,tetigi.com
@@ -21156,7 +21125,6 @@ DOMAIN,tns-sifo.se
 DOMAIN,toblog.snssdk.com
 DOMAIN,toboads.com
 DOMAIN,toc.io
-DOMAIN,todayapp.tv
 DOMAIN,todayjiaxiang.cn
 DOMAIN,tokenads.com
 DOMAIN,tollfreeforwarding.com
@@ -21822,9 +21790,7 @@ DOMAIN,wegetpaid.net
 DOMAIN,weilang.site
 DOMAIN,weizjzg.com
 DOMAIN,wejibk.com.cn
-DOMAIN,wel-wel-fie.com
 DOMAIN,wellhello.com
-DOMAIN,welllwrite.com
 DOMAIN,welt-der-links.de
 DOMAIN,weownthetraffic.com
 DOMAIN,weq.me
@@ -21950,7 +21916,6 @@ DOMAIN,x1ka.cn
 DOMAIN,x8ad.com
 DOMAIN,xad.com
 DOMAIN,xadcentral.com
-DOMAIN,xaxoro.com
 DOMAIN,xcelsiusadserver.com
 DOMAIN,xcggpt.com
 DOMAIN,xclaimwords.net

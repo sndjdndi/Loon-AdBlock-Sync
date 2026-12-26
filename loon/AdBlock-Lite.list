@@ -1,16 +1,16 @@
 #!name=AdBlock-Lite (Loon)
 #!desc=日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
-#!date=2026/12/25 08:00:14
+#!date=2026/12/26 07:49:17
 # NAME: AdBlock-Lite (Loon)
 # 规则用途: 日常推荐：开屏专项 + 双源共识广告域名 + HTTPDNS 拦截，体量与效果平衡
 # 原作者: QuantumultX-CN
-# 上游更新时间: 2026-12-25 08:00:14 (UTC+8)
+# 上游更新时间: 2026-12-26 07:49:17 (UTC+8)
 # 自动检查间隔: 每 12 小时（GitHub Actions，运行时间可能延迟）
 # 更新时间说明: 来自原 QX 规则的 UPDATED；实际检查时间请查看仓库 Actions。
 # Loon 使用方法: 添加为远程规则，策略选择 REJECT；不是插件，无需 MITM。
 # UPSTREAM: https://raw.githubusercontent.com/hwind2021/QuantumultX-AdBlock-CN/main/quantumultx/filter/AdBlock-Lite.list
 # SOURCE LICENSE: https://github.com/hwind2021/QuantumultX-AdBlock-CN/blob/main/LICENSE
-# Rule count: 22458
+# Rule count: 22452
 
 DOMAIN-SUFFIX,000dn.com
 DOMAIN-SUFFIX,001union.com
@@ -6904,7 +6904,6 @@ DOMAIN-SUFFIX,j17.xiumu.cn
 DOMAIN-SUFFIX,j93557g.com
 DOMAIN-SUFFIX,ja.gamersky.com
 DOMAIN-SUFFIX,ja1.gamersky.com
-DOMAIN-SUFFIX,jackao.net
 DOMAIN-SUFFIX,jadcenter.com
 DOMAIN-SUFFIX,jads.co
 DOMAIN-SUFFIX,jagcn.com
@@ -7149,7 +7148,6 @@ DOMAIN-SUFFIX,k.kksgl.top
 DOMAIN-SUFFIX,k.qzzxjc.com
 DOMAIN-SUFFIX,k3bos.com
 DOMAIN-SUFFIX,k5zoom.com
-DOMAIN-SUFFIX,k99.cc
 DOMAIN-SUFFIX,kadam.ru
 DOMAIN-SUFFIX,kaitongyewu.com
 DOMAIN-SUFFIX,kameleoon.com
@@ -10263,7 +10261,6 @@ DOMAIN-SUFFIX,refbanners.website
 DOMAIN-SUFFIX,refer.wordpress.com
 DOMAIN-SUFFIX,referer.org
 DOMAIN-SUFFIX,referforex.com
-DOMAIN-SUFFIX,refericon.pl
 DOMAIN-SUFFIX,refersion.com
 DOMAIN-SUFFIX,refinedads.com
 DOMAIN-SUFFIX,reftagger.com
@@ -11854,6 +11851,7 @@ DOMAIN-SUFFIX,tns-sifo.se
 DOMAIN-SUFFIX,toblog.snssdk.com
 DOMAIN-SUFFIX,toboads.com
 DOMAIN-SUFFIX,toc.io
+DOMAIN-SUFFIX,todayapp.tv
 DOMAIN-SUFFIX,todayjiaxiang.cn
 DOMAIN-SUFFIX,tokenads.com
 DOMAIN-SUFFIX,tollfreeforwarding.com
@@ -12185,7 +12183,6 @@ DOMAIN-SUFFIX,u.uc123.com
 DOMAIN-SUFFIX,u.yizuya.com
 DOMAIN-SUFFIX,u1.idongde.com
 DOMAIN-SUFFIX,u1.img.mobile.sina.cn
-DOMAIN-SUFFIX,u26u.com
 DOMAIN-SUFFIX,u349036.ff112222.com
 DOMAIN-SUFFIX,u51.me
 DOMAIN-SUFFIX,u5e.com
@@ -17780,7 +17777,6 @@ DOMAIN,j.credit.wwz114.cn
 DOMAIN,j.xingshangnet.com
 DOMAIN,j17.wenjutv.com
 DOMAIN,j93557g.com
-DOMAIN,jackao.net
 DOMAIN,jadcenter.com
 DOMAIN,jangonetwork.com
 DOMAIN,japanbros.com
@@ -17905,7 +17901,6 @@ DOMAIN,k.hbfls.vip
 DOMAIN,k.kksgl.top
 DOMAIN,k.qzzxjc.com
 DOMAIN,k5zoom.com
-DOMAIN,k99.cc
 DOMAIN,kadam.ru
 DOMAIN,kameleoon.com
 DOMAIN,kameleoon.eu
@@ -20041,7 +20036,6 @@ DOMAIN,refbanners.website
 DOMAIN,refer.wordpress.com
 DOMAIN,referer.org
 DOMAIN,referforex.com
-DOMAIN,refericon.pl
 DOMAIN,refersion.com
 DOMAIN,refinedads.com
 DOMAIN,reftagger.com
@@ -21122,6 +21116,7 @@ DOMAIN,tns-sifo.se
 DOMAIN,toblog.snssdk.com
 DOMAIN,toboads.com
 DOMAIN,toc.io
+DOMAIN,todayapp.tv
 DOMAIN,todayjiaxiang.cn
 DOMAIN,tokenads.com
 DOMAIN,tollfreeforwarding.com
@@ -21361,7 +21356,6 @@ DOMAIN,u-on.eu
 DOMAIN,u.api.look.360.cn
 DOMAIN,u.ctrip.com
 DOMAIN,u.oppomobile.com
-DOMAIN,u26u.com
 DOMAIN,u5e.com
 DOMAIN,u6.gg
 DOMAIN,u88.cn
